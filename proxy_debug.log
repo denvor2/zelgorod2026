@@ -1,0 +1,232 @@
+=== 2025-10-20 14:43:15 ===
+GET: Array
+(
+    [deal_id] => 167
+    [file_id] => 577
+)
+
+Raw params - deal_id: '167', file_id: '577'
+Parsed params - deal_id: 167, file_id: 577
+Webhook URL: https://zelgorod.bitrix24.ru/rest/1/witt3uq8qpycotyq/
+=== METHOD 1: disk.file.get ===
+Making request to: disk.file.get
+Params: Array
+(
+    [ID] => 577
+)
+
+Response HTTP code: 400
+Response: {"error":"ERROR_ARGUMENT","error_description":"Invalid value of parameter { Parameter #0 [ \u003Crequired\u003E $id ] }."}
+METHOD 1 failed: Array
+(
+    [error] => ERROR_ARGUMENT
+    [error_description] => Invalid value of parameter { Parameter #0 [ <required> $id ] }.
+)
+
+=== METHOD 2: crm.deal.get ===
+Making request to: crm.deal.get
+Params: Array
+(
+    [ID] => 167
+)
+
+Response HTTP code: 200
+Response: {"result":{"ID":"167","TITLE":"Продажа комнаты в 3-к.кв.  Зеленоград корп 914 кв 6","TYPE_ID":"SALE","STAGE_ID":"C1:PREPAYMENT_INVOICE","PROBABILITY":null,"CURRENCY_ID":"RUB","OPPORTUNITY":"0.00","IS_MANUAL_OPPORTUNITY":"N","TAX_VALUE":"0.00","LEAD_ID":null,"COMPANY_ID":null,"CONTACT_ID":"45","QUOTE_ID":null,"BEGINDATE":"2025-10-17T03:00:00+03:00","CLOSEDATE":"2025-10-24T03:00:00+03:00","ASSIGNED_BY_ID":"25","CREATED_BY_ID":"25","MODIFY_BY_ID":"25","DATE_CREATE"
+Deal found, checking photos field
+Found photos in field UF_CRM_1751554338: 7 items
+File 0: Array
+(
+    [id] => 589
+    [showUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=589
+    [downloadUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=589
+)
+
+File 1: Array
+(
+    [id] => 577
+    [showUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=577
+    [downloadUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=577
+)
+
+MATCH: Found file with ID 577 in deal
+Making request to: disk.file.get
+Params: Array
+(
+    [ID] => 577
+)
+
+Response HTTP code: 400
+Response: {"error":"ERROR_ARGUMENT","error_description":"Invalid value of parameter { Parameter #0 [ \u003Crequired\u003E $id ] }."}
+File 2: Array
+(
+    [id] => 579
+    [showUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=579
+    [downloadUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=579
+)
+
+File 3: Array
+(
+    [id] => 581
+    [showUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=581
+    [downloadUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=581
+)
+
+File 4: Array
+(
+    [id] => 583
+    [showUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=583
+    [downloadUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=583
+)
+
+File 5: Array
+(
+    [id] => 585
+    [showUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=585
+    [downloadUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=585
+)
+
+File 6: Array
+(
+    [id] => 587
+    [showUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=587
+    [downloadUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=587
+)
+
+=== METHOD 3: disk.version.get ===
+Making request to: disk.version.get
+Params: Array
+(
+    [ID] => 577
+)
+
+Response HTTP code: 400
+Response: {"error":"ERROR_ARGUMENT","error_description":"Invalid value of parameter { Parameter #0 [ \u003Crequired\u003E $id ] }."}
+METHOD 3 failed
+=== METHOD 4: disk.file.getversions ===
+Making request to: disk.file.getversions
+Params: Array
+(
+    [ID] => 577
+)
+
+Response HTTP code: 400
+Response: {"error":"ERROR_ARGUMENT","error_description":"Invalid value of parameter { Parameter #0 [ \u003Crequired\u003E $id ] }."}
+METHOD 4 failed
+ALL METHODS FAILED - Returning placeholder
+Placeholder image sent
+=== 2025-10-20 14:43:31 ===
+GET: Array
+(
+    [deal_id] => 167
+    [file_id] => 579
+)
+
+Raw params - deal_id: '167', file_id: '579'
+Parsed params - deal_id: 167, file_id: 579
+Webhook URL: https://zelgorod.bitrix24.ru/rest/1/witt3uq8qpycotyq/
+=== METHOD 1: disk.file.get ===
+Making request to: disk.file.get
+Params: Array
+(
+    [ID] => 579
+)
+
+Response HTTP code: 400
+Response: {"error":"ERROR_ARGUMENT","error_description":"Invalid value of parameter { Parameter #0 [ \u003Crequired\u003E $id ] }."}
+METHOD 1 failed: Array
+(
+    [error] => ERROR_ARGUMENT
+    [error_description] => Invalid value of parameter { Parameter #0 [ <required> $id ] }.
+)
+
+=== METHOD 2: crm.deal.get ===
+Making request to: crm.deal.get
+Params: Array
+(
+    [ID] => 167
+)
+
+Response HTTP code: 200
+Response: {"result":{"ID":"167","TITLE":"Продажа комнаты в 3-к.кв.  Зеленоград корп 914 кв 6","TYPE_ID":"SALE","STAGE_ID":"C1:PREPAYMENT_INVOICE","PROBABILITY":null,"CURRENCY_ID":"RUB","OPPORTUNITY":"0.00","IS_MANUAL_OPPORTUNITY":"N","TAX_VALUE":"0.00","LEAD_ID":null,"COMPANY_ID":null,"CONTACT_ID":"45","QUOTE_ID":null,"BEGINDATE":"2025-10-17T03:00:00+03:00","CLOSEDATE":"2025-10-24T03:00:00+03:00","ASSIGNED_BY_ID":"25","CREATED_BY_ID":"25","MODIFY_BY_ID":"25","DATE_CREATE"
+Deal found, checking photos field
+Found photos in field UF_CRM_1751554338: 7 items
+File 0: Array
+(
+    [id] => 589
+    [showUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=589
+    [downloadUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=589
+)
+
+File 1: Array
+(
+    [id] => 577
+    [showUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=577
+    [downloadUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=577
+)
+
+File 2: Array
+(
+    [id] => 579
+    [showUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=579
+    [downloadUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=579
+)
+
+MATCH: Found file with ID 579 in deal
+Making request to: disk.file.get
+Params: Array
+(
+    [ID] => 579
+)
+
+Response HTTP code: 400
+Response: {"error":"ERROR_ARGUMENT","error_description":"Invalid value of parameter { Parameter #0 [ \u003Crequired\u003E $id ] }."}
+File 3: Array
+(
+    [id] => 581
+    [showUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=581
+    [downloadUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=581
+)
+
+File 4: Array
+(
+    [id] => 583
+    [showUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=583
+    [downloadUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=583
+)
+
+File 5: Array
+(
+    [id] => 585
+    [showUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=585
+    [downloadUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=585
+)
+
+File 6: Array
+(
+    [id] => 587
+    [showUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=587
+    [downloadUrl] => /bitrix/components/bitrix/crm.deal.show/show_file.php?auth=&ownerId=167&fieldName=UF_CRM_1751554338&dynamic=Y&fileId=587
+)
+
+=== METHOD 3: disk.version.get ===
+Making request to: disk.version.get
+Params: Array
+(
+    [ID] => 579
+)
+
+Response HTTP code: 400
+Response: {"error":"ERROR_ARGUMENT","error_description":"Invalid value of parameter { Parameter #0 [ \u003Crequired\u003E $id ] }."}
+METHOD 3 failed
+=== METHOD 4: disk.file.getversions ===
+Making request to: disk.file.getversions
+Params: Array
+(
+    [ID] => 579
+)
+
+Response HTTP code: 400
+Response: {"error":"ERROR_ARGUMENT","error_description":"Invalid value of parameter { Parameter #0 [ \u003Crequired\u003E $id ] }."}
+METHOD 4 failed
+ALL METHODS FAILED - Returning placeholder
+Placeholder image sent
